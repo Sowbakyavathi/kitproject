@@ -93,8 +93,8 @@ const Book = () => {
             <h2>CONTACT</h2>
             <p>
               <strong>Email:</strong> XXXXXXXXXXXXXXXXXXXXXX <br />
-              <strong>Phone:</strong> +91 6380 510 996 <br />
-              <strong>Location:</strong> Chennai, Tamil Nadu, India
+              <strong>Phone:</strong> +91 763951227 <br />
+              <strong>Location:</strong> Dharapuram, Tamil Nadu, India
             </p>
           </div>
         </div>
